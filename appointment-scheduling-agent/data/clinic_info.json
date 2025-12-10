@@ -1,0 +1,24 @@
+{
+  "clinic_name": "HealthCare Plus Clinic",
+  "location": "123 Wellness Ave, Metropolis",
+  "hours": "Mon-Fri 9:00-17:00",
+  "parking": "Street parking and lot behind building",
+  "insurance": [
+    "Blue Cross Blue Shield",
+    "Aetna",
+    "Cigna",
+    "UnitedHealthcare",
+    "Medicare"
+  ],
+  "billing": "We accept major credit cards and insurance. Co-pays due at visit.",
+  "visit_preparation": [
+    "Photo ID",
+    "Insurance card",
+    "List of medications"
+  ],
+  "policies": {
+    "cancellation": "Please cancel at least 24 hours in advance.",
+    "late_arrival": "Arrive 10 minutes early. Arrivals >15 minutes late may be rescheduled."
+  },
+  "covid_protocols": "Masks optional. Testing recommended if symptomatic."
+}
